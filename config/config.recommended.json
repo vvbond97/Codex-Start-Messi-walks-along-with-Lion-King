@@ -1,0 +1,13 @@
+{
+  "playIntro": true,
+  "loopBackground": true,
+  "staticBackground": false,
+  "fadeStartSeconds": 12.8,
+  "fadeDurationSeconds": 1.8,
+  "residualAlpha": 0.18,
+  "introVolume": 1.0,
+  "showSubtitles": false,
+  "subtitleFadeSeconds": 0.5,
+  "subtitleWidthRatio": 0.6,
+  "subtitles": []
+}
